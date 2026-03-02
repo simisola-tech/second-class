@@ -1,0 +1,24 @@
+{
+  "name": "git-project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "joi": "^18.0.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/simisola-tech/third-class.git"
+  },
+  "bugs": {
+    "url": "https://github.com/simisola-tech/third-class/issues"
+  },
+  "homepage": "https://github.com/simisola-tech/third-class#readme"
+}

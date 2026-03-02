@@ -1,0 +1,20 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    width: 100%;
+    height: 100vh;
+    background-color: blue;
+    display: flex;
+}
+.card1{
+    width: 20%;
+    height: 40%;
+    background-color: orange;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
